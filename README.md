@@ -49,6 +49,7 @@ Join Trail of Bits for a free Ethereum Office Hours session by [reserving a slot
 * [Ethernaut](https://ethernaut.zeppelin.solutions/)
 * [EtherHack](https://etherhack.positive.com/)
 * [SI Blockchain CTF](https://blockchain-ctf.securityinnovation.com/)
+* [Rug Me Hard](https://reverb006.github.io/Rug-Me-Hard/) - Progressive Foundry Web3 & DeFi security CTF wargame modeled after real-world smart contract exploits.
 
 #### Writeups
 
